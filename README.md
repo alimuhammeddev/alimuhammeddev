@@ -5,35 +5,6 @@ A Front-end developer passionate about building beautiful, usable, responsive we
 
 ---
 
-## 🔭 I’m working on  
-- Improving UI/UX skills through real-world projects  
-- Learning more about TypeScript & state management  
-- Building more accessible web apps
-
----
-
-## 🌱 I’m currently learning  
-- Advanced JavaScript patterns & performance optimizations  
-- CSS tricks (flexbox, grid, animations)  
-- Testing frameworks (Jest, Cypress, etc.)
-
----
-
-## 👯 I’m looking to collaborate on  
-- Open source frontend UI components  
-- Design-driven web apps or product sites  
-- Front-end performance & accessibility improvements
-
----
-
-## 💬 Ask me about  
-- HTML / CSS techniques  
-- React / JavaScript / TypeScript  
-- Responsive & mobile-first design  
-- Web accessibility basics
-
----
-
 ## 📫 How to reach me  
 - **LinkedIn**: [Ali Muhammed](https://www.linkedin.com/in/alimuhammeddev)  
 - **Twitter / X**: [@alimuhammed_Dev](https://twitter.com/alimuhammed_Dev)  
