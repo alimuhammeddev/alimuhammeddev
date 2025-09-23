@@ -41,19 +41,6 @@ Front-end developer passionate about building beautiful, usable, responsive web 
 
 ---
 
-## 📂 Selected Projects  
-Here are some of my favorite recent projects:  
-| Project | Tech & Short Description |
-|---|---|
-| **ClicknShop** | TypeScript-based e-commerce web app |
-| **Mashop-Store** | JS store front-end implementation |
-| **Tomato** | Food delivery / e-commerce app |
-| **Fashion-Fit** | Fashion brand site with responsive layout |
-| **Techhub** | Learning platform / academy site |
-| **Analytica-Haven** | Dashboard/data analytics UI (in progress) |
-
----
-
 ## ⚙️ Tools & Technologies  
 
 ### Languages & Frameworks  
@@ -61,6 +48,7 @@ Here are some of my favorite recent projects:
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40"/>
+   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/next/react-original.svg" alt="React" width="40" height="40"/>
 </p>
 
 ### Styling  
