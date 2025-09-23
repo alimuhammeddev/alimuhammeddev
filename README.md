@@ -10,11 +10,6 @@ A Front-end developer passionate about building beautiful, usable, responsive we
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alimuhammeddev&layout=compact&theme=radical)
 ![GitHub Streak](https://streak-stats.demolab.com?user=alimuhammeddev&theme=radical)
 
-## 📫 How to reach me  
-- **LinkedIn**: [LinkedIn](https://www.linkedin.com/in/alimuhammeddev)  
-- **Twitter / X**: [X](https://twitter.com/alimuhammed_Dev)  
-- **Instagram**: [Instagram](https://www.instagram.com/alimuhammed_dev)  
-
 ---
 ## ⚙️ Tools & Technologies  
 
@@ -43,5 +38,10 @@ A Front-end developer passionate about building beautiful, usable, responsive we
 </p>
 
 ---
+
+## 📫 How to reach me  
+- **LinkedIn**: [LinkedIn](https://www.linkedin.com/in/alimuhammeddev)  
+- **Twitter / X**: [X](https://twitter.com/alimuhammed_Dev)  
+- **Instagram**: [Instagram](https://www.instagram.com/alimuhammed_dev)  
 
 Thanks for stopping by. I’m always open to learning, collaboration, or feedback. 😊
