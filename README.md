@@ -6,13 +6,9 @@ A Front-end developer passionate about building beautiful, usable, responsive we
 ---
 
 ### 🚀 My GitHub Stats  
-
-<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="30" />  
-
 ![Muhammed Ali's GitHub stats](https://github-readme-stats.vercel.app/api?username=alimuhammeddev&show_icons=true&theme=radical)  
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alimuhammeddev&layout=compact&theme=radical)  
 ![GitHub Streak](https://streak-stats.demolab.com?user=alimuhammeddev&theme=radical)  
-
 
 ---
 ## ⚙️ Tools & Technologies  
