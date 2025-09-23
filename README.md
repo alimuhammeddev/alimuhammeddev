@@ -1,7 +1,7 @@
 ## Hi there 👋
 
-I’m **Ali Muhammed Shekoduzer** (_aka alimuhammeddev_)  
-Front-end developer passionate about building beautiful, usable, responsive web experiences.
+I’m **Ali Muhammed Shekoduzer**  
+A Front-end developer passionate about building beautiful, usable, responsive web experiences.
 
 ---
 
