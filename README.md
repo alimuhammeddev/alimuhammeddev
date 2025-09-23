@@ -35,7 +35,7 @@ A Front-end developer passionate about building beautiful, usable, responsive we
 ---
 
 ## 📫 How to reach me  
-- **LinkedIn**: [Ali Muhammed](https://www.linkedin.com/in/ali-muhammeddev)  
+- **LinkedIn**: [Ali Muhammed](https://www.linkedin.com/in/alimuhammeddev)  
 - **Twitter / X**: [@alimuhammed_Dev](https://twitter.com/alimuhammed_Dev)  
 - **Instagram**: [alimuhammed_dev](https://www.instagram.com/alimuhammed_dev)  
 
