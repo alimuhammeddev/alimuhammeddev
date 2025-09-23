@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--# 
 I’m **Ali Muhammed Shekoduzer** (_aka alimuhammeddev_)  
 Front-end developer passionate about building beautiful, usable, responsive web experiences.
 
@@ -64,6 +63,3 @@ Here are some of my favorite recent projects:
 ---
 
 Thanks for stopping by. I’m always open to learning, collaboration, or feedback. 😊
-
-**alimuhammeddev/alimuhammeddev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile
--->
