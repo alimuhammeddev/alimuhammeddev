@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 I’m **Ali Muhammed Shekoduzer**  
-A Front-end developer passionate about building beautiful, usable, responsive web experiences.
+A Software developer passionate about building beautiful, usable, responsive web experiences.
 
 ---
 
@@ -42,6 +42,6 @@ A Front-end developer passionate about building beautiful, usable, responsive we
 ## 📫 How to reach me  
 - **LinkedIn**: [LinkedIn](https://www.linkedin.com/in/alimuhammeddev)  
 - **Twitter / X**: [X](https://twitter.com/alimuhammed_Dev)  
-- **Instagram**: [Instagram](https://www.instagram.com/alimuhammed_dev)  
+- **Instagram**: [Instagram](https://www.instagram.com/alimuhammed.website.developer)  
 
 Thanks for stopping by. I’m always open to learning, collaboration, or feedback. 😊
